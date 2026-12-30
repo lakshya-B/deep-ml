@@ -3,4 +3,4 @@ def linear_regression_normal_equation(X: list[list[float]], y: list[float]) -> l
     # Your code here, make sure to round
     x = np.array(X)
     Y = np.array(y)
-    return np.linalg.inv(x.T @ x) @ (x.T @ Y)
+    return np.round(np.linalg.inv(x.T @ x) @ (x.T @ Y) , 4)
