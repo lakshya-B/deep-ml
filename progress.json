@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:06:34.147Z",
+  "generated_at": "2027-01-02T14:54:04.393Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -798,6 +798,19 @@
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2027-01-02T14:06:33.319Z",
       "last_pushed_at": "2027-01-02T14:06:33.319Z"
+    },
+    "problem:802": {
+      "kind": "problem",
+      "id": "802",
+      "title": "Stochastic Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/802",
+      "path": "problems/0802-stochastic-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2027-01-02T14:54:02.607Z",
+      "last_pushed_at": "2027-01-02T14:54:02.607Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
